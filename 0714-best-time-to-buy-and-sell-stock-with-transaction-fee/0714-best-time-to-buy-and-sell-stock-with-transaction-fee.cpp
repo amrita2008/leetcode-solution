@@ -1,21 +1,18 @@
 class Solution {
 public:
     int maxProfit(vector<int>& prices, int fee) {
-        int n = prices.size();
-        vector<vector<long>> dp(n + 1, vector<long>(2, 0));
+       int n=prices.size();
+       int aheadNotBuy, aheadBuy, curBuy, curNotBuy;
+       aheadBuy=aheadNotBuy=0;
+       for(int i=n-1;i>=0;i--){
+            curNotBuy=max(prices[i]+aheadBuy,
+                          0+aheadNotBuy);
+            curBuy= max(-prices[i]-fee+aheadNotBuy,
+                        0+aheadBuy);
 
-        for (int ind = n - 1; ind >= 0; ind--) {
-            for (int buy = 0; buy <= 1; buy++) {
-                if (buy == 1) {
-                    dp[ind][buy] = max(-prices[ind]-fee + dp[ind + 1][0],
-                                       dp[ind + 1][1]);
-                } else {
-                    dp[ind][buy] = max(prices[ind] + dp[ind + 1][1],
-                                       dp[ind + 1][0]);
-                }
-            }
-        }
-
-        return dp[0][1];
+            aheadBuy=curBuy;
+            aheadNotBuy=curNotBuy;                         
+       }
+       return aheadBuy;
     }
 };
