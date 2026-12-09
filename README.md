@@ -137,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2126-destroying-asteroids](https://github.com/amrita2008/leetcode-solution/tree/master/2126-destroying-asteroids) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/amrita2008/leetcode-solution/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2256-minimum-average-difference](https://github.com/amrita2008/leetcode-solution/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/amrita2008/leetcode-solution/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/amrita2008/leetcode-solution/tree/master/2747-count-zero-request-servers) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/amrita2008/leetcode-solution/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/amrita2008/leetcode-solution/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -370,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/amrita2008/leetcode-solution/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/amrita2008/leetcode-solution/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/amrita2008/leetcode-solution/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/amrita2008/leetcode-solution/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/amrita2008/leetcode-solution/tree/master/2409-count-days-spent-together) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/amrita2008/leetcode-solution/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/amrita2008/leetcode-solution/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -511,6 +513,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/amrita2008/leetcode-solution/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/amrita2008/leetcode-solution/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/amrita2008/leetcode-solution/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [2301-match-substring-after-replacement](https://github.com/amrita2008/leetcode-solution/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/amrita2008/leetcode-solution/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/amrita2008/leetcode-solution/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/amrita2008/leetcode-solution/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
@@ -684,6 +687,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/amrita2008/leetcode-solution/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0796-rotate-string](https://github.com/amrita2008/leetcode-solution/tree/master/0796-rotate-string) |
+| [2301-match-substring-after-replacement](https://github.com/amrita2008/leetcode-solution/tree/master/2301-match-substring-after-replacement) |
 ## Memoization
 |  |
 | ------- |
