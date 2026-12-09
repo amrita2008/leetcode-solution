@@ -1,25 +1,34 @@
+
 class Solution {
 public:
-    int f(int ind, int target,vector<int>& coins,vector<vector<int>>& dp){
-        if(ind==0){
-            if(target%coins[ind]==0) return target/coins[ind];
-            else return 1e9;
-        }
-        if (dp[ind][target] != -1)
-            return dp[ind][target];
-
-        int nottake=0+f(ind-1,target,coins,dp);
-        int take=INT_MAX;
-        if(coins[ind]<=target){
-            take=1+f(ind,target-coins[ind],coins,dp);
-        }
-        return dp[ind][target]=min(take,nottake);
-    }
-    
     int coinChange(vector<int>& coins, int amount) {
-        int n=coins.size();
-        vector<vector<int>>dp(n,vector<int>(amount+1,-1));
-        int ans = f(n - 1, amount, coins,dp);
+        int n = coins.size();
+
+        vector<vector<int>> dp(n, vector<int>(amount + 1, 0));
+
+        for (int t = 0; t <= amount; t++) {
+            if (t % coins[0] == 0)
+                dp[0][t] = t / coins[0];
+            else
+                dp[0][t] = 1e9;
+        }
+
+        for (int ind = 1; ind < n; ind++) {
+            for (int t = 0; t <= amount; t++) {
+
+                int nottake = dp[ind - 1][t];
+
+                int take = 1e9;
+                if (coins[ind] <= t) {
+                    take = 1 + dp[ind][t - coins[ind]];
+                }
+
+                dp[ind][t] = min(take, nottake);
+            }
+        }
+
+        int ans = dp[n - 1][amount];
+
         return ans >= 1e9 ? -1 : ans;
     }
 };
