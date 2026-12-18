@@ -1395,4 +1395,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/amrita2008/leetcode-solution/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/amrita2008/leetcode-solution/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
