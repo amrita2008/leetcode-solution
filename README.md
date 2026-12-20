@@ -448,6 +448,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/amrita2008/leetcode-solution/tree/master/0877-stone-game) |
 | [1201-ugly-number-iii](https://github.com/amrita2008/leetcode-solution/tree/master/1201-ugly-number-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/amrita2008/leetcode-solution/tree/master/1248-count-number-of-nice-subarrays) |
+| [1323-maximum-69-number](https://github.com/amrita2008/leetcode-solution/tree/master/1323-maximum-69-number) |
 | [1352-product-of-the-last-k-numbers](https://github.com/amrita2008/leetcode-solution/tree/master/1352-product-of-the-last-k-numbers) |
 | [1390-four-divisors](https://github.com/amrita2008/leetcode-solution/tree/master/1390-four-divisors) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/amrita2008/leetcode-solution/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -751,6 +752,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0860-lemonade-change](https://github.com/amrita2008/leetcode-solution/tree/master/0860-lemonade-change) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/amrita2008/leetcode-solution/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/amrita2008/leetcode-solution/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [1323-maximum-69-number](https://github.com/amrita2008/leetcode-solution/tree/master/1323-maximum-69-number) |
 | [1386-cinema-seat-allocation](https://github.com/amrita2008/leetcode-solution/tree/master/1386-cinema-seat-allocation) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/amrita2008/leetcode-solution/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/amrita2008/leetcode-solution/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
