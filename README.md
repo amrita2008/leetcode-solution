@@ -1452,4 +1452,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/amrita2008/leetcode-solution/tree/master/0319-bulb-switcher) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/amrita2008/leetcode-solution/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
