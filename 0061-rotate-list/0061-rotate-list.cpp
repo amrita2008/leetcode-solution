@@ -1,25 +1,38 @@
 class Solution {
 public:
     ListNode* rotateRight(ListNode* head, int k) {
-        if(!head) return head;
-        
-        int len=1; // number of nodes
-        ListNode *newH, *tail;
-        newH=tail=head;
-        
-        while(tail->next)  // get the number of nodes in the list
-        {
+        if (!head || !head->next || k == 0)
+            return head;
+
+        int len = 1;
+        ListNode* tail = head;
+
+        // Find length and tail
+        while (tail->next) {
             tail = tail->next;
             len++;
         }
-        tail->next = head; // circle the link
 
-        if(k %= len) 
-        {
-            for(auto i=0; i<len-k; i++) tail = tail->next; // the tail node is the (len-k)-th node (1st node is head)
+        // Remove redundant rotations
+        k %= len;
+
+        if (k == 0) return head;
+
+        // Make circular
+        tail->next = head;
+
+        // Find new tail
+        int steps = len - k;
+        ListNode* newTail = head;
+
+        for (int i = 1; i < steps; i++) {
+            newTail = newTail->next;
         }
-        newH = tail->next; 
-        tail->next = NULL;
-        return newH;
+
+        // Break the circle
+        ListNode* newHead = newTail->next;
+        newTail->next = nullptr;
+
+        return newHead;
     }
 };
