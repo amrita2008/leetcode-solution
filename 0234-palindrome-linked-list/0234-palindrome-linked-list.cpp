@@ -10,18 +10,44 @@
  */
 class Solution {
 public:
+    ListNode* reverse(ListNode* head) {
+        ListNode* prev = nullptr;
+        while(head) {
+            ListNode* nxt = head->next;
+            head->next = prev;
+            prev = head;
+            head = nxt;
+        }
+        return prev;
+    }
+
     bool isPalindrome(ListNode* head) {
-        vector<int> vals;
-        while (head != nullptr) {
-            vals.push_back(head->val);
-            head = head->next;
+        if(!head || !head->next) return true;
+
+        ListNode* slow = head;
+        ListNode* fast = head;
+
+        while(fast->next && fast->next->next) {
+            slow = slow->next;
+            fast = fast->next->next;
         }
-        int n = vals.size();
-        for (int i = 0; i < n / 2; ++i) {
-            if (vals[i] != vals[n - 1 - i]) {
-                return false;
+
+        ListNode* second = reverse(slow->next);
+        ListNode* temp = second;
+
+        bool ans = true;
+
+        while(temp) {
+            if(head->val != temp->val) {
+                ans = false;
+                break;
             }
+            head = head->next;
+            temp = temp->next;
         }
-        return true;
+
+        slow->next = reverse(second);
+
+        return ans;
     }
 };
