@@ -1,22 +1,19 @@
 class Solution {
 public:
-    bool balanced = true;
+    int height(TreeNode* root) {
+        if (!root) return 0;
 
-    int dfs(TreeNode* node) {
-        if (node == nullptr)
-            return 0;
+        int lh = height(root->left);
+        int rh = height(root->right);
 
-        int l = dfs(node->left);
-        int r = dfs(node->right);
+        if (lh == -1 || rh == -1) return -1;
 
-        if (abs(l - r) > 1)
-            balanced = false;
+        if (abs(lh - rh) > 1) return -1;
 
-        return max(l, r) + 1;
+        return 1 + max(lh, rh);
     }
 
     bool isBalanced(TreeNode* root) {
-        dfs(root);
-        return balanced;
+        return height(root) != -1;
     }
 };
