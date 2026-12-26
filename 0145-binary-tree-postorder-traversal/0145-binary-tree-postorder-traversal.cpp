@@ -10,13 +10,17 @@
  * };
  */
 class Solution {
+private:
+    void recursivecall(TreeNode* node, vector<int>& res){
+        if(node==NULL) return;
+        recursivecall(node->left,res);
+        recursivecall(node->right,res);
+        res.push_back(node->val);
+    }  
 public:
     vector<int> postorderTraversal(TreeNode* root) {
-        if (!root) return {};
-        vector<int> left = postorderTraversal(root->left);
-        vector<int> right = postorderTraversal(root->right);
-        left.insert(left.end(), right.begin(), right.end());
-        left.push_back(root->val);
-        return left;
+        vector<int>res;
+        recursivecall(root,res);
+        return res;
     }
 };
