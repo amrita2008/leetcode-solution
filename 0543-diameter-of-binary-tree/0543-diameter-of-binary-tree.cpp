@@ -11,22 +11,21 @@
  */
 class Solution {
 public:
-    pair<int,int> fast(TreeNode* &root){
-        if (root == NULL){
-            return {0,0};
-        }
-        pair<int,int> left = fast(root->left);
-        pair<int,int> right = fast(root->right);
+    int diameter = 0;
 
-        int op1 = left.first;
-        int op2 = right.first;
-        int op3 = left.second+right.second;
-        pair<int,int> ans ;
-        ans.first = max(op1, max(op2,op3));
-        ans.second = max(left.second,right.second)+1;
-        return ans;
+    int height(TreeNode* root) {
+        if (!root) return 0;
+
+        int lh = height(root->left);
+        int rh = height(root->right);
+
+        diameter = max(diameter, lh + rh);
+
+        return 1 + max(lh, rh);
     }
+
     int diameterOfBinaryTree(TreeNode* root) {
-        return fast(root).first;
+        height(root);
+        return diameter;
     }
 };
