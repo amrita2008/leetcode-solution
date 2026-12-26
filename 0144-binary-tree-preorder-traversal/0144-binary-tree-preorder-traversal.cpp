@@ -8,7 +8,7 @@ public:
 
 private:
     void preorder(TreeNode* node, vector<int>& res) {
-        if (!node) return;
+        if (node==NULL) return;
         res.push_back(node->val);       
         preorder(node->left, res);      
         preorder(node->right, res);     
