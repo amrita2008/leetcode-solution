@@ -11,23 +11,15 @@
  */
 class Solution {
 public:
+    void Recursion(TreeNode* root, int level,vector<int>& result){
+        if(root==NULL) return;
+        if(result.size()==level) result.push_back(root->val);
+        Recursion(root->right,level+1,result);
+        Recursion(root->left,level+1,result);
+    }
     vector<int> rightSideView(TreeNode* root) {
         vector<int> result;
-        if (root==NULL) return result;
-        queue<TreeNode*> q;
-        q.push(root);
-        while (!q.empty()) {
-            int size = q.size();
-            for (int i = 0; i < size; i++) {
-                TreeNode* node = q.front();
-                q.pop();
-                if (i == size - 1) {
-                    result.push_back(node->val);
-                }
-                if (node->left) q.push(node->left);
-                if (node->right) q.push(node->right);
-            }
-        }
+        Recursion(root,0,result);
         return result;
     }
 };
